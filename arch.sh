@@ -63,7 +63,7 @@ sudo pacman -S --needed --noconfirm \
     docker docker-compose \
     kicad kicad-library kicad-library-3d \
     kdenlive kleopatra ghidra obs-studio obs-studio-plugin-browser \
-    gwenview qbittorrent konsole v4l2loopback-dkms ark peazip
+    gwenview qbittorrent konsole v4l2loopback-dkms ark peazip prismlauncher
 
 print_step "Enabling Docker service..."
 sudo systemctl enable --now docker.service
@@ -110,12 +110,11 @@ sudo systemctl enable --now displaylink.service
 # 4. Flatpak Packages
 # ==============================================================================
 print_section "INSTALLING FLATPAK PACKAGES"
-print_step "Installing Discord, Bitwarden, Telegram, and PrismLauncher..."
+print_step "Installing Discord, Bitwarden, Telegram..."
 sudo flatpak install -y flathub \
     dev.vencord.Vesktop \
     com.bitwarden.desktop \
     org.telegram.desktop \
-    org.prismlauncher.PrismLauncher \
     com.heroicgameslauncher.hgl
 
 # ==============================================================================
